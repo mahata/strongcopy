@@ -8,6 +8,7 @@ on:
     paths-ignore:
       - "web/**"
       - ".github/workflows/pages.yml"
+      - "AGENTS.md"
   pull_request:
     branches: [main]
 
